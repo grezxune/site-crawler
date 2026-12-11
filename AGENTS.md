@@ -43,11 +43,11 @@ A command-line tool that crawls every page on one website, saves each page's HTM
 ## Docs
 - The writing rules cover CLI output too.
 
-<!-- BEGIN:ai-tools-rules quality code security git writing prds -->
+<!-- BEGIN:ai-tools-rules v1.0.0 quality code security git writing prds -->
 
 ## Shared rules
 
-This block is copied from the shared rules at https://github.com/grezxune/ai-tools, and every sync rewrites it, so a change belongs there. A rule elsewhere in this file wins over a rule here.
+This block is copied from version 1.0.0 of the shared rules at https://github.com/grezxune/ai-tools, and every sync rewrites it, so a change belongs there. A rule elsewhere in this file wins over a rule here.
 
 ### Quality bar
 
