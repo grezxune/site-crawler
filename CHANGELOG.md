@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `AGENTS.md` carries the shared agent rules in a block that a sync rewrites. The file's own copies of those rules are gone, and so are two retired rules: the 200-line file target and the ban on naming AI assistants in commits.
+- The PRD template asks for a Quality section.
+
 - Added incremental crawls. A crawl into a folder with an earlier crawl of the same site sends `If-None-Match` and `If-Modified-Since`, keeps pages the server says are not modified, and leaves pages with the same text and links unwritten. It writes `changes/<time>/` with copies of the new and changed pages and a `changes.json` that lists new, changed, and removed pages and new and removed file URLs. `--fresh` ignores the earlier crawl. The report adds a "Changes since the last crawl" section.
 - A second crawl requests every page the earlier crawl saved, even pages nothing links to anymore. Pages that no longer load are listed as removed. Pages that still load but lost every link are listed as unlinked, and the CLI, the report's findings table, and a "Pages no longer linked" table call them out.
 - The manifest records each page's `ETag`.
