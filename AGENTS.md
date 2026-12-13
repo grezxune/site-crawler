@@ -43,11 +43,11 @@ A command-line tool that crawls every page on one website, saves each page's HTM
 ## Docs
 - The writing rules cover CLI output too.
 
-<!-- BEGIN:ai-tools-rules v1.0.0 quality code security git writing prds -->
+<!-- BEGIN:grez-standards v2.0.0 quality code security git writing prds -->
 
 ## Shared rules
 
-This block is copied from version 1.0.0 of the shared rules at https://github.com/grezxune/ai-tools, and every sync rewrites it, so a change belongs there. A rule elsewhere in this file wins over a rule here.
+This block is copied from version 2.0.0 of the shared rules at https://github.com/grezxune/grez-standards, and every sync rewrites it, so a change belongs there. A rule elsewhere in this file wins over a rule here.
 
 ### Quality bar
 
@@ -68,7 +68,7 @@ A score starts at the top of its band and drops a point for each further finding
 - Every change and every PRD holds each area at 9 or higher. Before finishing a change, check what it touches against the six areas. A PRD's Quality section says how the feature holds the bar.
 - When a change leaves a medium or worse finding open, say so before finishing. Close a security or data-loss gap the safe way and report what changed, asking first only when the fix changes what users can do. For any other gap, ask the user to choose: fix it now, accept it, or leave it open.
 - An accepted finding goes in `audits/accepted.md` with the reason, who accepted it, and a review date no more than 90 days out. It stops counting until that date. A finding left open keeps its area below 9, and every audit raises it again.
-- `audits/` holds a dated report from each full audit. The `audit` skill in https://github.com/grezxune/ai-tools runs one.
+- `audits/` holds a dated report from each full audit. The `audit` skill in https://github.com/grezxune/grez-standards runs one.
 
 ### Code
 
@@ -101,4 +101,4 @@ A score starts at the top of its band and drops a point for each further finding
 
 - Before building a feature, read its PRD in `prds/`. The template is in `prds/README.md`.
 
-<!-- END:ai-tools-rules -->
+<!-- END:grez-standards -->
